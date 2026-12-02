@@ -1,0 +1,6 @@
+{
+  "name": "Wayfarer",
+  "description": "Offline-first 3-day city travel itinerary planner with structured daily schedules for Rome, Paris, Tokyo, and New York.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
